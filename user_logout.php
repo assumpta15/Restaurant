@@ -1,0 +1,16 @@
+<?php
+
+ $db_name = 'mysql:host=localhost;dbname=digital';
+$user_name = 'root';
+$user_password = '';
+
+$conn = new PDO($db_name, $user_name, $user_password);
+
+
+session_start();
+session_unset();
+session_destroy();
+
+header('location:../home.php');
+
+?>
